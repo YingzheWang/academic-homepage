@@ -10,6 +10,7 @@ interests:
   - Micro-robotics
 social:
   - icon: message
+    label: Contact
     icon_pack: fas
     link: /#contact
   - display:
@@ -17,18 +18,22 @@ social:
     link: mailto:ywang@live.mech.eng.osaka-u.ac.jp
     icon_pack: fas
     icon: envelope
-  - icon: twitter
+    label: Email
+  - icon: orcid
+    label: ORCID
     icon_pack: fab
-    link: https://twitter.com/YingzheWang1991
+    link: https://orcid.org/0000-0002-8866-8851
     display:
       header: false
   - icon: google-scholar
+    label: Google Scholar
     icon_pack: ai
     link: https://scholar.google.com/citations?user=MRNgS7MAAAAJ&hl
   - display:
       header: false
     icon_pack: fab
     icon: researchgate
+    label: ResearchGate
     link: https://www.researchgate.net/profile/Yingzhe-Wang-5
 organizations:
   - name: The University of Osaka
