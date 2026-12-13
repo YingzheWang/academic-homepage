@@ -29,12 +29,6 @@ experience:
     location: Osaka, JAPAN
     date_start: '2022-11-01'
     date_end: ''
-    description: |2-
-      Reponsibility:
-      * Asist Professor in teaching
-      * Research on microrobots driven by artificial muscles
-      * Manage the daily work of the Lab
-      * Guide students' research
 
   - title: Specially Appointed Researcher (Full time)
     company: The University of Osaka
@@ -43,11 +37,6 @@ experience:
     location: Osaka, JAPAN
     date_start: '2021-10-01'
     date_end: '2022-10-31'
-    description: |2-
-      Reponsibility:
-      * Research on microrobots driven by artificial muscles
-      * Manage the daily work of the Lab
-      * Guide students' research
 
   - title: Specially Appointed Researcher (Part time)
     company: The University of Osaka
