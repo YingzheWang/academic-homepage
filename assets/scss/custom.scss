@@ -180,3 +180,10 @@ $profile-serif: "Times New Roman", Times, "Liberation Serif", serif;
     }
   }
 }
+
+.article-metadata sup.author-notes {
+  padding-left: .06em;
+  font-size: 1em;
+  font-weight: bold;
+  top: -.2em;
+}
