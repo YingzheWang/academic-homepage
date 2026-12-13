@@ -2,20 +2,18 @@
 title: Shining a light on constructing blood supply systems for artificial tissues
 date: 2026-07-30T17:07:33.792Z
 summary: >-
-  <!--StartFragment-->
-
-
   Researchers from the University of Osaka have developed a novel method for the photofabrication of tubular hydrogels, which may form the basis for constructing vascularization networks for artificial tissues in the future
-
-
-  https://www.eurekalert.org/news-releases/1137991
-
-
-  <!--EndFragment-->
 draft: false
 featured: false
 categories:
   - Research News
+links:
+  - name: EurekAlert!
+    url: https://www.eurekalert.org/news-releases/1137991
+  - name: AlphaGalileo
+    url: https://www.alphagalileo.org/en-gb/Item-Display/ItemId/276119
+  - name: Asia Research News
+    url: https://www.asiaresearchnews.com/content/shining-light-constructing-blood-supply-systems-artificial-tissues
 image:
   filename: featured.png
   focal_point: Smart
@@ -42,9 +40,5 @@ While the creation of fully functioning artificial tissues is still a long way o
 The article “Meniscus-Guided Interfacial Ring-by-Ring Assembly for In Situ Fabrication of Tubular Hydrogel Structures" was published in Advanced Materials at DOI: <https://doi.org/10.1002/adma.74064>
 
 <https://www.youtube.com/watch?v=RFDdAzpMO6U>
-
-* https://www.eurekalert.org/news-releases/1137991
-* https://www.alphagalileo.org/Item-Display/ItemId/276119
-* https://www.asiaresearchnews.com/content/shining-light-constructing-blood-supply-systems-artificial-tissues
 
 <!--EndFragment-->

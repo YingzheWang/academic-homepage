@@ -2,20 +2,14 @@
 title: "Special Issue : Advanced Techniques in Biorobotics"
 date: 2024-11-25T13:19:07.872Z
 summary: >-
-  <!--StartFragment-->
-
-
-  This Special Issue in *Electronics* aims to present the latest advances in electronic technologies as they pertain to biorobotics. We seek to provide a platform for researchers to share their findings and insights into how electronic components and systems can be optimized and applied to biohybrid robots, biosensors, bio-controllers, and biomimetic robots. 
-
-
-  <!--EndFragment-->
-
-
-  https://www.mdpi.com/journal/electronics/special_issues/3JZOR054L0
+  This Special Issue in *Electronics* aims to present the latest advances in electronic technologies as they pertain to biorobotics. We seek to provide a platform for researchers to share their findings and insights into how electronic components and systems can be optimized and applied to biohybrid robots, biosensors, bio-controllers, and biomimetic robots.
 draft: false
 featured: false
 categories:
   - Research News
+links:
+  - name: Electronics Special Issue
+    url: https://www.mdpi.com/journal/electronics/special_issues/3JZOR054L0
 image:
   filename: featured.png
   focal_point: Smart
@@ -86,5 +80,3 @@ Please visit the [Instructions for Authors](https://www.mdpi.com/journal/electr
 This special issue is now open for submission.
 
 <!--EndFragment-->
-
-* https://www.mdpi.com/journal/electronics/special_issues/3JZOR054L0
