@@ -6,6 +6,25 @@ $profile-serif: "Times New Roman", Times, "Liberation Serif", serif;
   font-weight: 400;
 }
 
+// Give the content three quarters of the row on desktop, keeping the profile intact.
+@media (min-width: 992px) {
+  .home-section .section-heading.col-lg-4 {
+    container-type: inline-size;
+    flex: 0 0 25%;
+    max-width: 25%;
+
+    + .col-lg-8 {
+      flex: 0 0 75%;
+      max-width: 75%;
+    }
+
+    > h1 {
+      font-size: 1.65rem;
+      font-size: clamp(1.65rem, 16.5cqi, 2.25rem);
+    }
+  }
+}
+
 // Scale both names to the profile column, including when it stacks on mobile.
 #about .portrait-title {
   container-type: inline-size;

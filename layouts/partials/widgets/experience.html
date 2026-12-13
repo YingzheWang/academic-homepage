@@ -1,5 +1,5 @@
 {{ $page := .page }}
-{{ $format := $page.Params.date_format | default "January 2006" }}
+{{ $format := $page.Params.date_format | default site.Params.locale.date_format }}
 <div class="col-12 {{ if eq ($page.Params.design.columns | default "2") "2" }}col-lg-8{{ end }}">
   {{ $page.Content }}
   <ol class="appointment-list list-unstyled mb-0">
