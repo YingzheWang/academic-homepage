@@ -84,3 +84,20 @@ $profile-serif: "Times New Roman", Times, "Liberation Serif", serif;
     background: #196bc0;
   }
 }
+
+// Keep Japanese project labels together and let the values wrap on mobile.
+.article-project .article-style > table {
+  width: 100%;
+
+  th, td {
+    padding: .4em 0;
+    vertical-align: top;
+    border-bottom: 1px solid rgba(128, 128, 128, .25);
+
+    &:first-child {
+      width: 1%;
+      white-space: nowrap;
+      padding-right: 1em;
+    }
+  }
+}
