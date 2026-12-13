@@ -1,3 +1,11 @@
+$profile-serif: "Times New Roman", Times, "Liberation Serif", serif;
+
+.home-section .section-heading > h1,
+#about .col-lg-8 > h1 {
+  font-family: $profile-serif;
+  font-weight: 400;
+}
+
 // Scale both names to the profile column, including when it stacks on mobile.
 #about .portrait-title {
   container-type: inline-size;
@@ -9,7 +17,7 @@
     flex-wrap: wrap;
     gap: 0.1em 0.24em;
     color: #122c47;
-    font: 400 2rem/1.1 "Times New Roman", Times, "Liberation Serif", serif;
+    font: 400 2rem/1.1 $profile-serif;
     font-size: clamp(1.55rem, 14cqi, 2.35rem);
     letter-spacing: -0.035em;
 
