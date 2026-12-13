@@ -9,6 +9,13 @@ authors:
   - Kazuyoshi Hirao
   - admin
   - Keisuke Morishima
+author_notes:
+  - Corresponding author
+  - ""
+  - ""
+  - ""
+  - ""
+  - Corresponding author
 doi: 10.3390/computation10100179
 publication: "*Computation, 10*(10), 179"
 abstract: Biobot-based insects have been investigated so far for various

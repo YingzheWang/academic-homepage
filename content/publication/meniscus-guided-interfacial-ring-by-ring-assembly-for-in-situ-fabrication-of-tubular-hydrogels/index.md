@@ -7,6 +7,10 @@ authors:
   - Yuki Kamiya
   - admin
   - Keisuke Morishima
+author_notes:
+  - ""
+  - Corresponding author
+  - Corresponding author
 doi: 10.1002/adma.74064
 publication: "*Advanced Materials, 38*(49), e74064"
 abstract: The fabrication of arteriole-scale blood vessel-like structures

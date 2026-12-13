@@ -14,6 +14,14 @@ authors:
   - Mingqiang Zhu
   - Fang Gu
   - Ruqian Sun
+author_notes:
+  - ""
+  - ""
+  - ""
+  - ""
+  - ""
+  - ""
+  - Corresponding author
 doi: 10.1016/j.sna.2026.118327
 publication: "*Sensors and Actuators A: Physical, 410*, 118327"
 abstract: Flexible sensors are increasingly required in extreme environments,

@@ -30,6 +30,11 @@ authors:
   - Takahiro Nitta
   - Yuichi Hiratsuka
   - Keisuke Morishima
+author_notes:
+  - Corresponding author
+  - ""
+  - ""
+  - Corresponding author
 doi: 10.1126/scirobotics.aba8212
 publication: "*Science Robotics, 7*(69), eaba8212"
 projects:

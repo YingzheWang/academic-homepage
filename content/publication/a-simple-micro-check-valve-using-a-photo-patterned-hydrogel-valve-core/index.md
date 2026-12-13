@@ -7,6 +7,11 @@ authors:
   - Kazuma Toyoda
   - Kaoru Uesugi
   - Keisuke Morishima
+author_notes:
+  - ""
+  - ""
+  - ""
+  - Corresponding author
 doi: 10.1016/j.sna.2020.111878
 publication: "*Sensors and Actuators A: Physical, 304*, 111878"
 abstract: Micro check valves play a pivotal role in many microfluidic systems.

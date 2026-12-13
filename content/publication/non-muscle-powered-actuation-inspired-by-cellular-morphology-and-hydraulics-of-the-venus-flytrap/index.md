@@ -7,6 +7,10 @@ authors:
   - Xiangli Zeng
   - admin
   - Keisuke Morishima
+author_notes:
+  - ""
+  - ""
+  - Corresponding author
 doi: 10.1007/s42235-025-00828-z
 publication: "*Journal of Bionic Engineering, 23*(2), 828-841"
 abstract: Bio-inspired and bio-hybrid principles are used to design robots that

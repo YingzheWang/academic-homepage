@@ -10,6 +10,12 @@ authors:
   - Takahiro Nitta
   - Yuichi Hiratsuka
   - Keisuke Morishima
+author_notes:
+  - ""
+  - ""
+  - ""
+  - ""
+  - Corresponding author
 doi: https://doi.org/10.34133/cbsystems.0106
 publication: "*Cyborg and Bionic Systems, 5*, 0106"
 abstract: A printable artificial muscle assembled from biomolecular motors,

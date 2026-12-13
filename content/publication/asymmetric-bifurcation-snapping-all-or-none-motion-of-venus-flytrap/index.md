@@ -6,6 +6,10 @@ authors:
   - Xiangli Zeng
   - admin
   - Keisuke Morishima
+author_notes:
+  - ""
+  - ""
+  - Corresponding author
 doi: https://doi.org/10.1038/s41598-024-82156-6
 publication: "*Scientific Reports, 15*(1), 4805"
 abstract: The Venus flytrap is a carnivorous plant that catches insects by

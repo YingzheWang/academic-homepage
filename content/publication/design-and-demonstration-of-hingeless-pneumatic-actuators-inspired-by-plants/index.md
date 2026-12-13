@@ -6,6 +6,10 @@ authors:
   - Xiangli Zeng
   - Admin
   - Keisuke Morishima
+author_notes:
+  - ""
+  - ""
+  - Corresponding author
 doi: 10.3390/biomimetics9100597
 publication: "*Biomimetics, 9*(10), 597"
 draft: false

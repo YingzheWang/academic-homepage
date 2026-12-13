@@ -9,6 +9,12 @@ authors:
   - Takahiro Nitta
   - Kaoru Uesugi
   - Keisuke Morishima
+author_notes:
+  - ""
+  - ""
+  - ""
+  - ""
+  - Corresponding author
 publication: "*23rd International Conference on Miniaturized Systems for
   Chemistry and Life Sciences (µTAS 2019)*"
 abstract: In this paper, we developed a microfluidic chip based method for

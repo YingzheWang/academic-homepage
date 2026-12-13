@@ -23,6 +23,26 @@ authors:
   - Keisuke Morishima
   - Shigeru Miyagawa
   - Yoshiki Sawa
+author_notes:
+  - ""
+  - ""
+  - Corresponding author
+  - ""
+  - ""
+  - ""
+  - ""
+  - ""
+  - ""
+  - ""
+  - ""
+  - ""
+  - ""
+  - ""
+  - ""
+  - ""
+  - ""
+  - Corresponding author
+  - Corresponding author
 doi: https://doi.org/10.1007/s42765-023-00313-4
 publication: "*Advanced Fiber Materials, 5*(6), 1905-1918"
 abstract: >+
