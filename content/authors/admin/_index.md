@@ -53,6 +53,6 @@ email: ""
 superuser: false
 highlight_name: true
 ---
-Yingzhe Wang is an assistant professor at the University of Osaka. His research interests include microrobotics, bio-hybrid robotics and microfluidics. He works in the Morishima Lab, which develops bio-hybrid wet robots, cyborg insects, and microfluidic devices.
+Yingzhe Wang is an assistant professor in the Department of Mechanical Engineering at The University of Osaka. His research interests include microrobotics, bio-hybrid robotics and microfluidics. He works in the Morishima Lab, which develops bio-hybrid wet robots, cyborg insects, and microfluidic devices.
 
 {{< icon name="download" pack="fas" >}} Download my {{< staticref "uploads/yingzhewang_resume.pdf" "newtab" >}}resume{{< /staticref >}}.
