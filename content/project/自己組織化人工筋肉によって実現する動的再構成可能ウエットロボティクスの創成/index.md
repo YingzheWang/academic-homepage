@@ -14,7 +14,7 @@ tags:
   - Bio-hybrid-robotics
 links:
   - url: https://kaken.nii.ac.jp/ja/grant/KAKENHI-PROJECT-22H04951/
-    name: 科研費
+    name: 科研費（KAKEN）
 image:
   filename: featured.jpg
   focal_point: Smart

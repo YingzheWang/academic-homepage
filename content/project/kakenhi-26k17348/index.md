@@ -13,6 +13,9 @@ tags:
 links:
   - name: 科研費（KAKEN）
     url: https://kaken.nii.ac.jp/ja/grant/KAKENHI-PROJECT-26K17348/
+image:
+  filename: featured.jpg
+  preview_only: false
 ---
 分子人工筋肉の三次元造形技術を確立し、複雑な形状を持つ人工筋肉の作製と収縮方向の制御を目指す。
 

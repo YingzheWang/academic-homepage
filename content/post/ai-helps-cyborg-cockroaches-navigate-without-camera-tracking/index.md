@@ -9,6 +9,16 @@ draft: false
 featured: false
 categories:
   - Research News
+links:
+  - name: Asia Research News
+    url: https://www.asiaresearchnews.com/content/ai-helps-cyborg-cockroaches-navigate-without-camera-tracking
+image:
+  filename: featured.png
+  preview_only: false
+  caption: >-
+    Cyborg cockroach and laboratory obstacle course (Fig. 1). Xiaofeng Zheng et al.,
+    ROBOMECH Journal (2026), via [Asia Research News](https://www.asiaresearchnews.com/content/ai-helps-cyborg-cockroaches-navigate-without-camera-tracking).
+    [CC BY-NC-ND](https://creativecommons.org/licenses/by-nc-nd/4.0/).
 ---
 The University of Osaka and Diponegoro University reported on a study co-authored by Yingzhe Wang in *ROBOMECH Journal*. In a laboratory obstacle course, AI-assisted cockroaches reached the exit in all 25 trials. The system used data from sensors carried by the insects to guide their movement. External cameras recorded the trials for analysis.
 
