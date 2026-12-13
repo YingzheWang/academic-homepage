@@ -1,5 +1,6 @@
 ---
 title: Posts
+layout: full-archive
 cms_exclude: true
 
 # View.

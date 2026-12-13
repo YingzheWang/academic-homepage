@@ -25,7 +25,7 @@ content:
     exclude_future: false
     exclude_past: false
   # Choose how many pages you would like to display (0 = all pages)
-  count: 9
+  count: 6
   archive:
     enable: true
   # Choose how many pages you would like to offset by
