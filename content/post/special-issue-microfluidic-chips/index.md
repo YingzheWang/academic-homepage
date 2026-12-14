@@ -2,8 +2,10 @@
 title: "Special Issue on Microfluidic Chips: Design, Fabrication and Applications"
 date: 2026-12-14
 summary: >-
-  Jiaqing Xie, Yingzhe Wang and Qian Yu are Guest Editors of this Special Issue
-  of *Micromachines*. The submission deadline is **2027.9.30**.
+  This Special Issue in *Micromachines* explores advances in the design and
+  fabrication of microfluidic chips. We welcome studies on how chip architecture,
+  integrated sensors and data analysis improve point-of-care testing, single-cell
+  analysis and environmental monitoring.
 draft: false
 featured: false
 categories:
