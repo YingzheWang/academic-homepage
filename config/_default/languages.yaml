@@ -1,22 +1,37 @@
-# Languages
-#   Create a section for each of your site's languages.
-#   Documentation: https://wowchemy.com/docs/guide/language/
-
-# Default language
 en:
   languageCode: en-us
-  # Uncomment for multi-lingual sites, and move English content into `en` sub-folder.
-  #contentDir: content/en
+  languageName: English
+  weight: 1
+  params:
+    short_title: Yingzhe Wang
 
-# Uncomment the lines below to configure your website in a second language.
-#zh:
-#  languageCode: zh-Hans
-#  contentDir: content/zh
-#  title: Chinese website title...
-#  params:
-#    description: Site description in Chinese...
-#  menu:
-#    main:
-#      - name: 传
-#        url: '#about'
-#        weight: 1
+zh:
+  languageCode: zh-Hans
+  languageName: 简体中文
+  weight: 2
+  hasCJKLanguage: true
+  title: 王颖哲
+  params:
+    locale:
+      date_format: '2006.1'
+      time_format: '15:04'
+      address_format: zh
+    marketing:
+      seo:
+        description: 王颖哲，大阪大学工学研究科机械工程系特任助理教授。研究方向包括微型机器人、生物混合机器人和微流控器件。
+    footer:
+      copyright:
+        license:
+          enable: true
+          allow_derivatives: false
+          allow_commercial: false
+        notice: '© {year} 王颖哲。本网站内容采用 {license} 许可协议。'
+  menu:
+    main:
+      - {name: 首页, url: '#about', weight: 10}
+      - {name: 学术任职, url: '#experience', weight: 20}
+      - {name: 新闻动态, url: '#posts', weight: 30}
+      - {name: 科研项目, url: '#projects', weight: 40}
+      - {name: 论文成果, url: '#publications', weight: 50}
+      - {name: 荣誉奖励, url: '#achievements', weight: 60}
+      - {name: 联系方式, url: '#contact', weight: 70}

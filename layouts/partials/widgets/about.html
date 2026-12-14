@@ -15,6 +15,7 @@
   {{ errorf "Could not find an author page at `%s`. Please check the value of `author` in your About widget and create an associated author page if one does not already exist. See https://wowchemy.com/docs/page-builder/#about " $person_page_path }}
 {{end}}
 {{ $person := $person_page.Params }}
+{{ $primary := site.Sites.First.GetPage $person_page_path }}
 {{ $avatar := ($person_page.Resources.ByType "image").GetMatch "*avatar*" }}
 {{ $avatar_shape := site.Params.features.avatar.shape | default "circle" }}
 
@@ -64,7 +65,7 @@
       </div>
 
       <ul class="network-icon">
-        {{ range $person.social }}
+        {{ range ($person.social | default $primary.Params.social) }}
         {{ $pack := or .icon_pack "fas" }}
         {{ $pack_prefix := $pack }}
         {{ if in (slice "fab" "fas" "far" "fal") $pack }}
@@ -79,6 +80,9 @@
           {{ $target = "target=\"_blank\" rel=\"noopener\"" }}
         {{ end }}
         {{ $label := .label | default .icon }}
+        {{ if eq site.Language.Lang "zh" }}
+          {{ $label = index (dict "message" "联系我" "envelope" "电子邮件" "google-scholar" "谷歌学术") .icon | default $label }}
+        {{ end }}
         <li>
           <a href="{{ $link | safeURL }}" {{ $target | safeHTMLAttr }} aria-label="{{ $label }}" title="{{ $label }}">
             {{ with resources.Get (printf "media/icons/brands/%s.svg" .icon) }}
@@ -123,7 +127,7 @@
           <li>
             <i class="fa-li fas fa-graduation-cap"></i>
             <div class="description">
-              <p class="course">{{ .course }}{{ with .year }}, {{ . }}{{ end }}</p>
+              <p class="course">{{ .course }}{{ with .year }}{{ if eq site.Language.Lang "zh" }}，{{ else }}, {{ end }}{{ . }}{{ end }}</p>
               <p class="institution">{{ .institution }}</p>
             </div>
           </li>

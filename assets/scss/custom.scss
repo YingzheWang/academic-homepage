@@ -187,3 +187,59 @@ $profile-serif: "Times New Roman", Times, "Liberation Serif", serif;
   font-weight: bold;
   top: -.2em;
 }
+
+#navbar-main .language-switch {
+  display: inline-flex;
+  align-items: center;
+  gap: .28rem;
+  margin-left: .4rem;
+  font-size: .77rem;
+  white-space: nowrap;
+
+  [aria-current] { font-weight: 700; }
+  .language-divider { opacity: .4; }
+  a { padding: .35rem 0; }
+}
+
+html[lang|="zh"] {
+  .home-section .section-heading h1,
+  #about .col-lg-8 > h1,
+  #profile .profile-name [lang="zh-Hans"] {
+    font-family: "Songti SC", "Noto Serif CJK SC", "SimSun", serif;
+    font-weight: 600;
+    letter-spacing: .045em;
+  }
+
+  #profile .profile-name {
+    align-items: baseline;
+    gap: .24em;
+    [lang="zh-Hans"] {
+      order: -1;
+      font-size: .9em;
+      color: inherit;
+    }
+    [lang="en"] {
+      font-size: .58em;
+      letter-spacing: normal;
+    }
+  }
+
+  #about .article-style { line-height: 1.85; }
+  #about .article-style p { margin-bottom: .8em; }
+  #contact #person-email { overflow-wrap: anywhere; }
+
+  .project-toolbar .btn { letter-spacing: normal; }
+}
+
+// Leave room for the language switch next to search and theme controls.
+@media (max-width: 575.98px) {
+  #navbar-main .navbar-brand-mobile-wrapper {
+    position: static;
+    flex: 1;
+    .navbar-brand { font-size: clamp(.9rem, 4.5vw, 1.2rem); }
+  }
+}
+@media (min-width: 992px) and (max-width: 1199.98px) {
+  #navbar-main .navbar-brand { font-size: 1.05rem; }
+  #navbar-content .nav-link { padding-inline: .35rem; }
+}

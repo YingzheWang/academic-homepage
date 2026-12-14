@@ -40,7 +40,7 @@ experience:
     company_logo: osaka-u
     location: Osaka, JAPAN
     date_start: '2019-10-01'
-    date_end: '2021-03-31'
+    date_end: '2021-09-30'
 
 design:
   columns: '2'

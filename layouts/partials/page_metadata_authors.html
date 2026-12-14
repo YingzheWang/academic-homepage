@@ -18,7 +18,8 @@
     {{- if isset $.Params "author_notes" -}}
       {{- with (index $.Params.author_notes $index) -}}
         {{- if eq (lower .) "corresponding author" -}}
-          <sup class="author-notes" data-toggle="tooltip" title="{{ . }}" aria-label="{{ . }}" tabindex="0">*</sup>
+          {{- $label := cond (eq site.Language.Lang "zh") "通讯作者" . -}}
+          <sup class="author-notes" data-toggle="tooltip" title="{{ $label }}" aria-label="{{ $label }}" tabindex="0">*</sup>
         {{- else -}}
           <i class="author-notes fas fa-info-circle" data-toggle="tooltip" title="{{.}}"></i>
         {{- end -}}
