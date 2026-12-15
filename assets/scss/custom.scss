@@ -257,12 +257,16 @@ html[lang|="zh"] {
   }
 }
 
-// Remove the theme's spacer columns around Type and Publication.
-.pub > .article-container > .row {
-  > .col-md-1:empty { display: none; }
-  > .col-md-10 {
-    flex: 0 0 100%;
-    max-width: 100%;
+// Size the label column to the longest label, regardless of page width.
+.publication-details {
+  dd { margin: 0 0 .5em; overflow-wrap: anywhere; }
+
+  @media (min-width: 576px) {
+    display: grid;
+    grid-template-columns: max-content minmax(0, 1fr);
+    column-gap: .75em;
+
+    dd { margin: 0; }
   }
 }
 
