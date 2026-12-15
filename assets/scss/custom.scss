@@ -243,3 +243,31 @@ html[lang|="zh"] {
   #navbar-main .navbar-brand { font-size: 1.05rem; }
   #navbar-content .nav-link { padding-inline: .35rem; }
 }
+
+// Detail pages share a centered text and figure column, separate from the lists.
+@media (min-width: 760px) {
+  .article-container {
+    max-width: clamp(760px, 90vw, 1000px);
+
+    &.featured-image-wrapper {
+      padding-inline: 20px;
+    }
+
+    > h1 { text-wrap: balance; }
+  }
+}
+
+// Keep captions clear of labels and scales in research figures.
+.featured-image-wrapper .article-header-caption {
+  position: static;
+  display: block;
+  padding: .55rem 1rem 0;
+  background: transparent;
+  color: inherit;
+  opacity: 1;
+  line-height: 1.5;
+  text-align: center;
+  text-wrap: balance;
+
+  a { color: inherit; text-decoration: underline; }
+}
