@@ -1,6 +1,8 @@
 ---
 title: A straight microchannel separates nanoparticles from microparticles
-date: 2026-12-08T00:00:00+08:00
+# Use noon to order the two December 8 stories on the site.
+date: 2026-12-08T12:00:00+08:00
+lastmod: 2026-12-08T12:00:00+08:00
 summary: >-
   A team including Yingzhe Wang used a straight channel with multiple outlets
   to separate 190-nanometer particles from 2-micrometer particles. Jiangsu

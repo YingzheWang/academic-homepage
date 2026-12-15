@@ -1,6 +1,7 @@
 ---
 title: AI helps cyborg cockroaches navigate without camera tracking
 date: 2026-12-08
+lastmod: 2026-12-08
 summary: >-
   A University of Osaka and Diponegoro University study shows how sensor data
   can guide cyborg cockroaches through a laboratory obstacle course without

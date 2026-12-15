@@ -1,6 +1,8 @@
 ---
 title: "Special Issue on Microfluidic Chips: Design, Fabrication and Applications"
-date: 2026-12-14
+# Only the announcement month is known. The site displays year and month.
+date: 2026-11-01
+lastmod: 2026-11-01
 summary: >-
   This Special Issue in *Micromachines* explores advances in the design and
   fabrication of microfluidic chips. We welcome studies on how chip architecture,

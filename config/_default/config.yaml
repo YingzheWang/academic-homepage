@@ -31,6 +31,9 @@ module:
 ############################
 
 enableGitInfo: false
+# Honor explicit editorial dates before falling back to the Git commit date.
+frontmatter:
+  lastmod: [lastmod, ':git', date, publishDate]
 summaryLength: 30
 paginate: 10
 enableEmoji: true
