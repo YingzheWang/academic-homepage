@@ -20,6 +20,25 @@ removePathAccents: true
 ############################
 
 module:
+  # Use the same article bundles in both languages, keeping localized section titles.
+  mounts:
+    - source: content
+      target: content
+      excludeFiles: ["post/**", "publication/**"]
+    - source: content/post
+      target: content/post
+      lang: en
+    - source: content/publication
+      target: content/publication
+      lang: en
+    - source: content/post
+      target: content/post
+      lang: zh
+      excludeFiles: "_index*.md"
+    - source: content/publication
+      target: content/publication
+      lang: zh
+      excludeFiles: "_index*.md"
   imports:
     - path: github.com/wowchemy/wowchemy-hugo-themes/modules/wowchemy-plugin-netlify-cms
     - path: github.com/wowchemy/wowchemy-hugo-themes/modules/wowchemy-plugin-netlify

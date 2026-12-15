@@ -1,0 +1,6 @@
+{{- /* Only localize the citation heading. Keep editorial headings and anchors intact. */ -}}
+{{- $title := .Text -}}
+{{- if and (eq .Level 2) (in (slice "Related paper" "関連論文" "相关论文") .PlainText) -}}
+  {{- $title = i18n "related_paper" -}}
+{{- end -}}
+<h{{ .Level }} id="{{ .Anchor }}">{{ $title | safeHTML }}</h{{ .Level }}>

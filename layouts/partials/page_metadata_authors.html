@@ -2,7 +2,10 @@
 
 {{- $taxonomy := "authors" }}
 {{ if .Param $taxonomy }}
-  {{ range $index, $value := (.GetTerms $taxonomy) }}
+  {{/* Keep publication bylines identical in both interfaces, including the bilingual profile name. */}}
+  {{ $record := . }}
+  {{ if eq .Type "publication" }}{{ $record = index .AllTranslations 0 }}{{ end }}
+  {{ range $index, $value := ($record.GetTerms $taxonomy) }}
     {{- /* Highlight the author's name? */ -}}
     {{- $highlight_name := .Page.Params.highlight_name | default false -}}
 

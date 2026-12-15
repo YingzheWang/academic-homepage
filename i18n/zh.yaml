@@ -14,3 +14,19 @@
   translation: 成果类型
 - id: date
   translation: 年份
+- id: publication
+  translation: 发表来源
+- id: pub_journal
+  translation: 期刊论文
+- id: pub_conf
+  translation: 会议论文
+- id: related_paper
+  translation: 相关论文
+- id: home
+  translation: 首页
+- id: close
+  translation: 关闭
+- id: theme_selector
+  translation: 显示设置
+- id: authors
+  translation: 作者

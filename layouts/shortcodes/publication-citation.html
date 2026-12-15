@@ -1,5 +1,5 @@
 {{- $path := printf "/publication/%s" (.Get 0) -}}
-{{- with site.Sites.First.GetPage $path -}}
+{{- with site.GetPage $path -}}
   {{ partial "views/citation" (dict "page" $.Page "item" .) }}
 {{- else -}}
   {{ errorf "Publication %s not found at %s" $path $.Position }}

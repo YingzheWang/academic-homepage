@@ -252,8 +252,11 @@ html[lang|="zh"] {
     &.featured-image-wrapper {
       padding-inline: 20px;
     }
+  }
 
-    > h1 { text-wrap: balance; }
+  // Let news headlines fill the column and fit long CJK titles without a lone final character.
+  .article > .article-container > h1 {
+    font-size: clamp(1.8rem, 3.9vw, 2.05rem);
   }
 }
 
