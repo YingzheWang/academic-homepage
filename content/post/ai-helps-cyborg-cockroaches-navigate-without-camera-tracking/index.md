@@ -27,4 +27,6 @@ image:
 ---
 The University of Osaka and Diponegoro University reported on a study co-authored by Yingzhe Wang in *ROBOMECH Journal*. In a laboratory obstacle course, AI-assisted cockroaches reached the exit in all 25 trials. The system used data from sensors carried by the insects to guide their movement. External cameras recorded the trials for analysis.
 
-[Read the paper in *ROBOMECH Journal*](https://doi.org/10.1186/s40648-026-00366-1) · [View the publication entry]({{< relref "/publication/onboard-sensor-driven-state-recognition-and-adaptive-stimulation-control-for-autonomous-cyborg-cockroaches" >}})
+## Related paper
+
+{{< publication-citation "onboard-sensor-driven-state-recognition-and-adaptive-stimulation-control-for-autonomous-cyborg-cockroaches" >}}

@@ -1,0 +1,9 @@
+{{/* Cite a paper not listed in the site's publication collection. */}}
+<div class="pub-list-item view-citation" style="margin-bottom: 1rem">
+  <i class="far fa-file-alt pub-icon" aria-hidden="true"></i>
+  <span class="article-metadata li-cite-author">{{ .Get "authors" | markdownify }}</span>
+  ({{ .Get "year" }}).
+  <a href="{{ .Get "url" }}" target="_blank" rel="noopener">{{ .Get "title" }}</a>.
+  {{ .Get "publication" | markdownify }}.
+  <p><a class="btn btn-outline-primary btn-page-header btn-sm" href="https://doi.org/{{ .Get "doi" }}" target="_blank" rel="noopener">DOI</a></p>
+</div>

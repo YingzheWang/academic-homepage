@@ -10,15 +10,13 @@ categories:
 links:
   - name: 江苏科技大学
     url: https://www.just.edu.cn/2026/1208/c11935a380579/page.htm
-  - name: ScienceDirect
-    url: https://www.sciencedirect.com/science/article/abs/pii/S138358662604445X
 image:
   filename: featured.jpg
   preview_only: false
   caption: >-
     有鞘流（上）和无鞘流（下）两种模式下的颗粒运动轨迹。图片来源为[江苏科技大学](https://www.just.edu.cn/2026/1208/c11935a380579/page.htm)。
 ---
-12 月 8 日，江苏科技大学报道了王颖哲参与的一项国际合作研究。研究团队设计了一款惯性微流控芯片，只用一条直通道就能分离纳米颗粒与微米颗粒，分别获得高纯度样品。
+12 月 8 日，江苏科技大学报道了王颖哲参与的[一项国际合作研究](https://www.sciencedirect.com/science/article/abs/pii/S138358662604445X)。研究团队设计了一款惯性微流控芯片，只用一条直通道就能分离纳米颗粒与微米颗粒，分别获得高纯度样品。
 
 芯片有两种工作模式。在有鞘流模式下，研究人员从入口两侧注入液体，将样品约束在较窄的区域内。在无鞘流模式下，样品直接流入通道。不同粒径的颗粒在通道中沿不同轨迹运动，研究人员由此可以在不同出口分别收集颗粒。这种方法有望用于分离和分析细胞外囊泡等微小生物颗粒。
 

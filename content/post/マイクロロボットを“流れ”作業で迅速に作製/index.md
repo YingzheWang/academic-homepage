@@ -28,3 +28,7 @@ image:
 本研究成果は、2022年8月24日午後2時（米国時間）に発行される科学雑誌「Science Robotics」の表紙を飾りました。
 
 <!--EndFragment-->
+
+## 関連論文
+
+{{< publication-citation "in-situ-integrated-micro-robots-driven-by-artificial-muscles-built" >}}

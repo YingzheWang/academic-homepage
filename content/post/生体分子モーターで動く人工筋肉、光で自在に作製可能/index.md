@@ -30,3 +30,7 @@ image:
 本研究成果は、2021年4月19日（英国時間）に科学雑誌「Nature Materials」誌のオンライン版で公開された。なお、本研究は新エネルギー・産業技術総合開発機構（NEDO）「次世代人工知能・ロボット中核技術開発」（JPNP15009）、日本学術振興会（JSPS）科研費 新学術領域研究「分子ロボティクス」の支援を受けて行われた。
 
 <!--EndFragment-->
+
+## 関連論文
+
+{{< publication-citation "a-printable-active-network-actuator-built-from-an-engineered-biomolecular-motor" >}}
