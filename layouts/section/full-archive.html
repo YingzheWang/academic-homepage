@@ -2,9 +2,11 @@
   {{ partial "page_header.html" . }}
   <div class="universal-wrapper">
     {{ with .Content }}<div class="article-style">{{ . }}</div>{{ end }}
-    {{ $section := . }}
-    {{ if eq .Section "post" }}{{ $section = site.Sites.First.GetPage "section" "post" }}{{ end }}
-    {{ range $index, $item := $section.RegularPages.ByDate.Reverse }}
+    {{ $items := .RegularPages }}
+    {{ if and (eq .Section "post") (ne .Lang site.Sites.First.Language.Lang) }}
+      {{ $items = $items.MergeByLanguage (site.Sites.First.GetPage "section" "post").RegularPages }}
+    {{ end }}
+    {{ range $index, $item := $items.ByDate.Reverse }}
       {{ partial "functions/render_view" (dict "page" $ "item" $item "view" ($.Params.view | default "compact") "index" $index) }}
     {{ end }}
   </div>

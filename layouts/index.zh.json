@@ -1,7 +1,7 @@
 {{- /* Generate the search index. */ -}}
 {{- $index := slice -}}
 {{- $shared := where site.Sites.First.RegularPages "Section" "in" (slice "post" "publication") -}}
-{{- $pages := site.RegularPages | union $shared -}}
+{{- $pages := site.RegularPages.MergeByLanguage $shared -}}
 {{- /* Add the index page of multi-page content separately since it's not in RegularPages above. */ -}}
 {{- $pages := $pages | union (where (where site.Pages "Kind" "section") "Type" "book") -}}
 {{- /* Add author pages to index so their bios can be searched. Hide empty `/authors/` node. */ -}}
