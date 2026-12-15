@@ -257,6 +257,15 @@ html[lang|="zh"] {
   }
 }
 
+// Remove the theme's spacer columns around Type and Publication.
+.pub > .article-container > .row {
+  > .col-md-1:empty { display: none; }
+  > .col-md-10 {
+    flex: 0 0 100%;
+    max-width: 100%;
+  }
+}
+
 // Keep captions clear of labels and scales in research figures.
 .featured-image-wrapper .article-header-caption {
   position: static;
