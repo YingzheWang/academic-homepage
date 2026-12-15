@@ -3,7 +3,7 @@
 {{ $view := .Get 1 }}
 {{ $source := site.Sites.First }}
 {{ $limit := (index (($source.GetPage "/home").Resources.Match (printf "%ss.md" $section)) 0).Params.content.count }}
-{{ $items := (where site.RegularPages "Section" $section).MergeByLanguage (where $source.RegularPages "Section" $section) }}
+{{ $items := where $source.RegularPages "Section" $section }}
 {{ range $i, $item := first $limit (sort $items "Date" "desc") }}
   {{ partial "functions/render_view" (dict "page" $.Page "item" $item "view" $view "index" $i) }}
 {{ end }}
